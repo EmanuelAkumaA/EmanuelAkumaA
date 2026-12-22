@@ -1,55 +1,41 @@
+<picture><source media="(max-width: 600px)" srcset="img/capa-celular.svg"><img src="img/capa.svg" width="100%" alt="Emanuel Rocha, CEO e fundador da Kuma Tech. Classe: engenharia. Ataque: agentes de IA. Defesa: pentest."></picture>
 
+Sou engenheiro de software, formado em Ciência da Computação, e fundador da **[Kuma Tech](https://kumatech.com.br)**, empresa brasileira de tecnologia. Construo agentes de IA para WhatsApp, CRM, rastreamento de vendas e sistemas próprios para empresas do Brasil, Portugal, Irlanda, Canadá e Estados Unidos.
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ADFF2F&height=120&section=header"/>
+<picture><source media="(max-width: 600px)" srcset="img/historia-celular.svg"><img src="img/historia.svg" width="100%" alt="Minha história em seis fases. Os jogos: Queria criar jogos; O código: Virei engenheiro; A segurança: Aprendi a proteger; As pessoas: Ajudei iniciantes; A Kuma Tech: Fundada em 2025; Próxima fase: Em andamento"></picture>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00FFFF&size=35&center=true&vCenter=true&width=1000&lines=HELLO+WORLD!,+My+name+is+Emanuel+Akuma;I'm+from+Brazil;I+Graduated+Developer+Full+Stack+Python;Be+Welcome!+:%29)](https://git.io/typing-svg)
+### Escolha seu agente
 
-<div align="center">  
-  <img width="55%" height="195px" src="https://github-readme-stats.vercel.app/api?username=EmanuelAkumaA&show_icons=true&count_private=true&hide_border=true&title_color=ADFF2F&icon_color=00FFFF&text_color=c9d1d9&bg_color=000000" alt="EmanuelAkumaA github stats" /> 
-  <img width="42%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmanuelAkumaA&layout=compact&hide_border=true&title_color=ADFF2F&text_color=c9d1d9&bg_color=000000" />
-</div>
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=EmanuelAkumaA&bg_color=080808&color=00e6e2&line=62d813&point=1016c1&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<br>
-<div>
-  <div align="center">
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=EmanuelAkumaA&theme=merko" alt="EmanuelAkumaA" />
-  </div>
-</div>
-<br>
-<br>
+Agentes de IA que atendem no WhatsApp. Quando a conversa pede gente, eles passam para a equipe.
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=EmanuelAkumaA&theme=onedark&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
+<img src="img/agente-italo.svg" width="154" alt="Ítalo, agente de IA: Comercial">
+<img src="img/agente-gia.svg" width="154" alt="Gia, agente de IA: Clínica">
+<img src="img/agente-zaya.svg" width="154" alt="Zaya, agente de IA: Moda">
+<img src="img/agente-sofi.svg" width="154" alt="Sofi, agente de IA: Festas">
+<img src="img/agente-selly.svg" width="154" alt="Selly, agente de IA: Loja on-line">
 </p>
 
-<div align="center"> 
-<a href="https://instagram.com/akumaa_dev?igshid=ZDdkNTZiNTM=" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
-<a href = "mailto:cmp.1a.emmanuel.akuma.dev@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/emanuel-junior-da-silva-da-rocha-644556261/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
- </div>
+### Missões entregues
 
-### MY SKIlS:
+<p align="center">
+<a href="https://kumatech.com.br"><img src="img/kuma-trace.svg" width="416" alt="Kuma Trace: Rastreio do clique à venda: mostra qual anúncio trouxe cada cliente."></a>
+<a href="https://kumaone.com.br"><img src="img/kuma-one.svg" width="416" alt="Kuma One: Agenda para clínicas dentro do CRM, com aplicativo do profissional."></a>
+<a href="https://kumatech.com.br"><img src="img/kuma-hq.svg" width="416" alt="Kuma HQ: Escritório virtual em que a equipe trabalha e recebe o cliente por um link."></a>
+<a href="https://kumatech.com.br"><img src="img/kuma-pulse.svg" width="416" alt="Kuma Pulse: Painel ao vivo dos agentes de IA: conversas, custos e alertas."></a>
+</p>
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![Html](https://img.shields.io/badge/HTML-0D1117?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117)&nbsp;
-![SQL Lite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![GIT](https://img.shields.io/badge/GIT-0D1117?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![VsCode](https://img.shields.io/badge/Visual_Studio-0D1117?style=for-the-badge&logo=visual%20studio&logoColor=whit)&nbsp;
+A maior parte do meu código é de clientes e fica em repositórios privados. Os projetos acima são uma amostra.
 
-### STUDYING IN THIS MOMENT:
+### Arsenal
 
-![MY SQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117)&nbsp;
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=white)&nbsp;
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{EmanuelAkumaA}/count.svg" /></p> 
-<br>
-</div>
+<picture><source media="(max-width: 600px)" srcset="img/ferramentas-celular.svg"><img src="img/ferramentas.svg" width="100%" alt="Ferramentas: TypeScript, Next.js, React, Node.js, Python, OpenAI, n8n, WhatsApp, Meta, Google Ads, Supabase, PostgreSQL, Upstash, Vercel, WordPress"></picture>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00FFFF&height=120&section=footer"/>
+### Próxima missão
+
+<p align="center">
+<a href="https://kumatech.com.br"><img src="img/contato-globe.svg" width="176" alt="kumatech.com.br"></a>
+<a href="https://wa.me/5551989724112"><img src="img/contato-whatsapp.svg" width="129" alt="WhatsApp"></a>
+<a href="https://www.linkedin.com/in/emanuel_akuma"><img src="img/contato-linkedin.svg" width="118" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/kumatechbr"><img src="img/contato-instagram.svg" width="127" alt="Instagram"></a>
+</p>
