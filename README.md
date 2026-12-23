@@ -6,7 +6,7 @@ Sou engenheiro de software, formado em Ciência da Computação, e fundador da *
 
 ### Escolha seu agente
 
-Agentes de IA que atendem no WhatsApp. Quando a conversa pede gente, eles passam para a equipe.
+Agentes de IA que atendem no WhatsApp. Quando a conversa pede gente, eles passam para a equipe. [Conheça os cinco](https://github.com/EmanuelAkumaA/agentes-ia-whatsapp).
 
 <p align="center">
 <img src="img/agente-italo.svg" width="154" alt="Ítalo, agente de IA: Comercial">
@@ -19,9 +19,9 @@ Agentes de IA que atendem no WhatsApp. Quando a conversa pede gente, eles passam
 ### Missões entregues
 
 <p align="center">
-<a href="https://kumatech.com.br"><img src="img/kuma-trace.svg" width="416" alt="Kuma Trace: Rastreio do clique à venda: mostra qual anúncio trouxe cada cliente."></a>
-<a href="https://kumaone.com.br"><img src="img/kuma-one.svg" width="416" alt="Kuma One: Agenda para clínicas dentro do CRM, com aplicativo do profissional."></a>
-<a href="https://kumatech.com.br"><img src="img/kuma-hq.svg" width="416" alt="Kuma HQ: Escritório virtual em que a equipe trabalha e recebe o cliente por um link."></a>
+<a href="https://github.com/EmanuelAkumaA/kuma-trace"><img src="img/kuma-trace.svg" width="416" alt="Kuma Trace: Rastreio do clique à venda: mostra qual anúncio trouxe cada cliente."></a>
+<a href="https://github.com/EmanuelAkumaA/kuma-one-agenda"><img src="img/kuma-one.svg" width="416" alt="Kuma One: Agenda para clínicas dentro do CRM, com aplicativo do profissional."></a>
+<a href="https://github.com/EmanuelAkumaA/kuma-hq"><img src="img/kuma-hq.svg" width="416" alt="Kuma HQ: Escritório virtual em que a equipe trabalha e recebe o cliente por um link."></a>
 <a href="https://kumatech.com.br"><img src="img/kuma-pulse.svg" width="416" alt="Kuma Pulse: Painel ao vivo dos agentes de IA: conversas, custos e alertas."></a>
 </p>
 
